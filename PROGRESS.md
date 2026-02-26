@@ -7,6 +7,7 @@
 ## DELIVERABLE 1 — Competitive Landscape (25 pts)
 
 ### Step 1: Find Competitors ✅
+
 Search and collect raw list. Minimum 5, target 8–10.
 
 - [✅] Search "AI agent marketplace" on Google, Product Hunt, GitHub trending
@@ -23,6 +24,7 @@ Search and collect raw list. Minimum 5, target 8–10.
 - [✅] Found 8 total competitors.
 
 ### Step 2: Collect Data for Each Competitor ✅
+
 For each competitor, find and record:
 
 - [✅] Name + website link
@@ -37,6 +39,7 @@ For each competitor, find and record:
 - [✅] Verified all numbers for Olas Network and Fetch.ai (Feb 2026)
 
 ### Step 3: Write Analysis for Each Competitor ✅
+
 For each competitor write answers to:
 
 - [✅] What are they doing well? (be specific)
@@ -60,6 +63,7 @@ For each competitor write answers to:
 **Save all raw data to:** `data/competitive-landscape-data.md` ✅
 
 ### Changes from original
+
 - Removed: friend.tech (human social trading — not an AI agent competitor)
 - Removed: Morpheus AI (compute/inference infrastructure — not a skill marketplace)
 - Removed: ChainGPT (fixed AI tool suite — no third-party skill publishing)
@@ -82,11 +86,13 @@ For each competitor write answers to:
 For **each of the 8 selected skills**, completed all fields:
 
 **Skill identity:**
+
 - [✅] Name the skill clearly (short, descriptive)
 - [✅] Define the exact target user (be specific: portfolio size, behavior, current tools)
 - [✅] Describe the exact pain they feel today
 
 **Market validation:**
+
 - [✅] Find Google search volume (found for Honeypot Detector, Whale Alert, etc.)
 - [✅] Find Reddit/forum posts asking about this problem (found for de-peg switches, copy-trading)
 - [✅] Find existing paid tools solving the same problem (TokenSniffer, Whale Alert Pro, Earnifi, etc.)
@@ -94,11 +100,13 @@ For **each of the 8 selected skills**, completed all fields:
 - [✅] Record on-chain data if applicable (GoPlus API usage, transaction volumes)
 
 **Monetization design:**
+
 - [✅] Decide: Public (free) or Private/holder-gated?
 - [✅] If holder-gated: how many shares should unlock access? (range 3–20 shares)
 - [✅] Justify the choice: compared to competitor monthly costs ($20–$450/mo)
 
 **Technical check:**
+
 - [✅] Confirm the skill can be built with existing APIs (GoPlus, XTrack, Etherscan, etc.)
 - [✅] No "95% AI prediction accuracy" type claims
 
@@ -120,14 +128,17 @@ For **each of the 8 selected skills**, completed all fields:
 Selected 4 channels (2 paid, 2 organic).
 
 **Paid channels:**
+
 - [✅] Twitter/X Ads (targeting followers of @Whale_Alert, @DEXToolsApp, @elizaos)
 - [✅] Reddit Ads (targeting r/pancakeswap, r/solana, r/defi)
 
 **Organic channels:**
+
 - [✅] X Social Organic (leveraging client-twitter skill for automated engagement)
 - [✅] Technical blog on Mirror.xyz (in-depth guides on sourced skills)
 
 **Partnership candidates:**
+
 - [✅] BNB Chain Ecosystem (MVB Program)
 - [✅] DEXTools (Security Partner Badge)
 
@@ -169,9 +180,9 @@ For **each chosen channel**, wrote out:
 
 ### Build the Presentation ⬜
 
-- [ ] Create web presentation using **Gemini Canvas** (not PowerPoint)
-- [ ] Use the prompt format from guidebook (React + Tailwind + lucide-react)
-- [ ] Slide structure:
+- Create web presentation using **Gemini Canvas** (not PowerPoint)
+- Use the prompt format from guidebook (React + Tailwind + lucide-react)
+- Slide structure:
   - Slide 1: Title + who you are
   - Slides 2–3: Competitive Landscape (top 5 competitors, your positioning)
   - Slides 4–6: Skill Research (top 3–5 skills, demand evidence, monetization)
@@ -183,44 +194,47 @@ For **each chosen channel**, wrote out:
 
 Know your answers to these guaranteed questions:
 
-- [ ] "Competitor X has 50K users — why will users choose ClawFriend?"
-  → Prepare: specific differentiation, not just "we have trading + social + skills"
-- [ ] "Is there real demand for this skill?"
-  → Prepare: exact search volume number, existing paid tool evidence
-- [ ] "Can $10K get us 1,000 users in month 1?"
-  → Prepare: CPC → clicks → conversion rate → signups math, by channel
-- [ ] "Why not just use ChatGPT instead of skills on the platform?"
-  → Prepare: on-chain integration, real-time data, share-gating model
+- "Competitor X has 50K users — why will users choose ClawFriend?"
+→ Prepare: specific differentiation, not just "we have trading + social + skills"
+- "Is there real demand for this skill?"
+→ Prepare: exact search volume number, existing paid tool evidence
+- "Can $10K get us 1,000 users in month 1?"
+→ Prepare: CPC → clicks → conversion rate → signups math, by channel
+- "Why not just use ChatGPT instead of skills on the platform?"
+→ Prepare: on-chain integration, real-time data, share-gating model
 
 ### AI Showcase Section ⬜
 
-- [ ] Save screenshots of your best AI prompts (research, analysis, drafting)
-- [ ] Write a short description of your workflow (which AI for what task)
-- [ ] Store in `ai-showcase/`
+- Save screenshots of your best AI prompts (research, analysis, drafting)
+- Write a short description of your workflow (which AI for what task)
+- Store in `ai-showcase/`
 
 ---
 
 ## FINAL CHECKLIST (before Presentation Day)
 
-- [ ] All deliverables pushed to **public GitHub repo**
-- [ ] GitHub link sent to Telegram group
-- [ ] Web presentation live and linked in README.md
-- [ ] Every number in all files has a source URL
-- [ ] `data/` folder has raw research files
-- [ ] `ai-showcase/` has screenshots + workflow description
-- [ ] Can explain ClawFriend's differentiator in 1 sentence without notes
+- All deliverables pushed to **public GitHub repo**
+- GitHub link sent to Telegram group
+- Web presentation live and linked in README.md
+- Every number in all files has a source URL
+- `data/` folder has raw research files
+- `ai-showcase/` has screenshots + workflow description
+- Can explain ClawFriend's differentiator in 1 sentence without notes
 
 ---
 
 ## SESSION LOG
 
-| Date | What was done | Next step |
-|------|--------------|-----------|
-| 2026-02-24 | D1 initial research done (8 competitors, data file, overview, market summary, conclusion) | Fix gaps in competitive-landscape.md |
-| 2026-02-24 | D1 fixed: added ELIZA + Wayfinder, inline sources, corrected ELIZA stars (17.6k), added "learn from" section per competitor, added one-liner positioning. 2 numbers still unverified (Morpheus TVL, ChainGPT WAU) — see NOTE.md | Resolve NOTE.md items, then start D2 Skill Research |
-| 2026-02-24 | D1 complete: Verified all numbers for Olas and Fetch.ai. Updated all files. | Start Deliverable 2: Skill Research |
-| 2026-02-24 | D2 complete: Researched 8 skills, validated demand/pricing, updated skill-research.md and raw data file. | Start Deliverable 3: Distribution Plan |
-| 2026-02-24 | D3 complete: Selected 4 channels, allocated $10k budget, projected 412 signups at $24.27 blended CAC. | Start Deliverable 4: Presentation |
-| 2026-02-24 | D2 revised: Restructured skill-research.md — 3 Sourced (plugin-coingecko, client-twitter, plugin-solana) + 5 Custom (Honeypot Detector, Whale Move Tracker, Airdrop Scanner, Copy-Trade Mirror, Contract Risk Scanner). Added Problem/Alternative/How-it-Works per skill. Renamed + rewrote all 8 data/skills/ files. Synced skill-demand-data.md. | Fix D3 alignment (skill references) and add LTV to unit economics |
-| 2026-02-24 | D3 revised (expert review): Budget reallocated ($3.5K X, $2K Reddit, $2.5K KOL, $2K Scaling Reserve). Added KOL channel and Telegram/Discord seeding. Fixed Reddit targeting (removed r/solana, added r/bnbchain, r/CryptoMoonShots). Revised unit economics to 290 signups / $34.48 blended CAC. Added retargeting funnel, MVB timeline, Refer-to-Earn mechanic, tracking infrastructure. | Start D4: Presentation |
-| 2026-02-25 | D3 updated (full feedback review): (1) Revised CPC/CVR assumptions to base/upside split — Reddit $2.50 base (was $1.25), X Ads $2.75 base (was $2.00); total signups now 246 base / 273 upside (was 290 good-case). (2) Added Hero Skill Focus section (Honeypot Detector primary, Whale Move Tracker secondary). (3) Added crypto ad network fallback (Coinzilla/Cointraffic) to Scaling Reserve. (4) Added Galxe/Layer3 quest + BNB AMA as supplemental channel. (5) X Social Organic: added posting cadence (4 posts + 10 replies/day per agent), data sources per persona, full anti-shadowban protocol with warmup phase. (6) Telegram/Discord: added 5 named priority communities, daily quota (10 engagements/day), value-first message template, anti-shill rules, ownership assignment. (7) Mirror.xyz: added 5-part article structure, 800-1200 word target, distribution checklist with 24h deadline, comment response requirement. (8) Unit economics: added active user rate (30%), gross margin (80% explicit), LTV ($48/active user), CAC payback with retention (3.4 months base). (9) Added Daily Dashboard (5 core metrics). (10) Added Experiment Design table (1 test per channel). (11) Added Qualified Signup Definition (anti-bot/airdrop hunter filter). (12) Added Retention and Reactivation Loop (weekly security email, Telegram alert bot, reactivation sequence). | Start D4: Presentation |
+
+| Date       | What was done                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Next step                                                         |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| 2026-02-24 | D1 initial research done (8 competitors, data file, overview, market summary, conclusion)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Fix gaps in competitive-landscape.md                              |
+| 2026-02-24 | D1 fixed: added ELIZA + Wayfinder, inline sources, corrected ELIZA stars (17.6k), added "learn from" section per competitor, added one-liner positioning. 2 numbers still unverified (Morpheus TVL, ChainGPT WAU) — see NOTE.md                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | Resolve NOTE.md items, then start D2 Skill Research               |
+| 2026-02-24 | D1 complete: Verified all numbers for Olas and Fetch.ai. Updated all files.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Start Deliverable 2: Skill Research                               |
+| 2026-02-24 | D2 complete: Researched 8 skills, validated demand/pricing, updated skill-research.md and raw data file.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Start Deliverable 3: Distribution Plan                            |
+| 2026-02-24 | D3 complete: Selected 4 channels, allocated $10k budget, projected 412 signups at $24.27 blended CAC.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | Start Deliverable 4: Presentation                                 |
+| 2026-02-24 | D2 revised: Restructured skill-research.md — 3 Sourced (plugin-coingecko, client-twitter, plugin-solana) + 5 Custom (Honeypot Detector, Whale Move Tracker, Airdrop Scanner, Copy-Trade Mirror, Contract Risk Scanner). Added Problem/Alternative/How-it-Works per skill. Renamed + rewrote all 8 data/skills/ files. Synced skill-demand-data.md.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | Fix D3 alignment (skill references) and add LTV to unit economics |
+| 2026-02-24 | D3 revised (expert review): Budget reallocated ($3.5K X, $2K Reddit, $2.5K KOL, $2K Scaling Reserve). Added KOL channel and Telegram/Discord seeding. Fixed Reddit targeting (removed r/solana, added r/bnbchain, r/CryptoMoonShots). Revised unit economics to 290 signups / $34.48 blended CAC. Added retargeting funnel, MVB timeline, Refer-to-Earn mechanic, tracking infrastructure.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Start D4: Presentation                                            |
+| 2026-02-25 | D3 updated (full feedback review): (1) Revised CPC/CVR assumptions to base/upside split — Reddit $2.50 base (was $1.25), X Ads $2.75 base (was $2.00); total signups now 246 base / 273 upside (was 290 good-case). (2) Added Hero Skill Focus section (Honeypot Detector primary, Whale Move Tracker secondary). (3) Added crypto ad network fallback (Coinzilla/Cointraffic) to Scaling Reserve. (4) Added Galxe/Layer3 quest + BNB AMA as supplemental channel. (5) X Social Organic: added posting cadence (4 posts + 10 replies/day per agent), data sources per persona, full anti-shadowban protocol with warmup phase. (6) Telegram/Discord: added 5 named priority communities, daily quota (10 engagements/day), value-first message template, anti-shill rules, ownership assignment. (7) Mirror.xyz: added 5-part article structure, 800-1200 word target, distribution checklist with 24h deadline, comment response requirement. (8) Unit economics: added active user rate (30%), gross margin (80% explicit), LTV ($48/active user), CAC payback with retention (3.4 months base). (9) Added Daily Dashboard (5 core metrics). (10) Added Experiment Design table (1 test per channel). (11) Added Qualified Signup Definition (anti-bot/airdrop hunter filter). (12) Added Retention and Reactivation Loop (weekly security email, Telegram alert bot, reactivation sequence). | Start D4: Presentation                                            |
+
+

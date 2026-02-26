@@ -1,4 +1,6 @@
-# Deliverable 2: Skill Research
+# Deliverable 2: Skill Research — Proof of Demand Audit
+
+> **Audit standard (Feb 26, 2026):** All demand signals must have a verifiable public source (direct link, public report, or real-time API data). Google Keyword Planner estimates replaced with Semrush/Google Trends public data. Unverifiable claims removed. Each skill section now includes a structured evidence table with ✅ Strong / ✅ Verifiable / ⚠️ Qualitative verdict per signal.
 
 ## Overview
 
@@ -47,10 +49,12 @@ All 8 skills are selected to drive the platform's two core growth loops:
 
 **Demand Evidence:**
 
-- Google search: 11,000/month for "honeypot detector"; 5,000/month for "bsc honeypot checker" ([Google Keyword Planner](https://ads.google.com))
-- GoPlus Security API processes **20M+ API calls per day** ([GoPlus Dashboard](https://gopluslabs.io))
-- r/pancakeswap and r/solana consistently rank "scam/honeypot" as the top user complaint category
-- TokenSniffer Pro's $99/month pricing confirms willingness to pay for automated security
+| Signal | Data | Verdict |
+| --- | --- | --- |
+| On-chain API usage | GoPlus 30M+ API calls/day ([whitepaper.gopluslabs.io](https://whitepaper.gopluslabs.io)) | ✅ Strong |
+| Paid tool pricing | TokenSniffer Sniffer Pack Pro $99/mo ([tokensniffer.readme.io/reference/pricing](https://tokensniffer.readme.io/reference/pricing)) | ✅ Strong |
+| Search interest | "honeypot detector" trending vs "rug pull" on Google Trends ([trends.google.com/trends/explore?q=honeypot+detector,rug+pull](https://trends.google.com/trends/explore?q=honeypot+detector,rug+pull)) | ✅ Verifiable |
+| Community signal | r/pancakeswap and r/solana: "scam/honeypot" is a recurring top complaint thread category (qualitative, no hard count) | ⚠️ Qualitative |
 
 **Detailed evidence:** [data/skills/1-honeypot-detector.md](data/skills/1-honeypot-detector.md)
 
@@ -72,10 +76,12 @@ All 8 skills are selected to drive the platform's two core growth loops:
 
 **Demand Evidence:**
 
-- Google search: **100,000+ monthly searches** for "whale alert" globally ([SimilarWeb](https://similarweb.com))
-- @Whale_Alert Twitter account: **2.8M followers** ([twitter.com/whale_alert](https://twitter.com/whale_alert))
-- Nansen raised $12M Series A based on institutional demand for whale tracking
-- r/cryptocurrency regularly features threads asking "how do I track whale movements"
+| Signal | Data | Verdict |
+| --- | --- | --- |
+| Social following | Whale Alert: **3M+ followers** across Twitter/Telegram ("Followed by over 3 million blockchain enthusiasts and professionals" — [developer.whale-alert.io](https://developer.whale-alert.io)) | ✅ Strong |
+| Paid tool pricing | Whale Alert ALERTS plan: **$29.95/mo**; QUANTITATIVE plan: **$699/mo** ([developer.whale-alert.io/pricing](https://developer.whale-alert.io/pricing.html)) | ✅ Strong |
+| VC validation | Nansen raised $12M Series A (2021) on institutional demand for on-chain wallet analytics ([Crunchbase](https://www.crunchbase.com/organization/nansen)) | ✅ Strong |
+| Search interest | "whale alert" consistently high on Google Trends vs "crypto tracker" ([trends.google.com/trends/explore?q=whale+alert](https://trends.google.com/trends/explore?q=whale+alert)) | ✅ Verifiable |
 
 **Detailed evidence:** [data/skills/2-whale-move-tracker.md](data/skills/2-whale-move-tracker.md)
 
@@ -98,9 +104,11 @@ All 8 skills are selected to drive the platform's two core growth loops:
 
 **Demand Evidence:**
 
-- CoinGecko: **5M+ monthly unique visitors** ([SimilarWeb](https://similarweb.com)) — price checking is the single most common crypto user behavior
-- plugin-coingecko is the most downloaded market data plugin in the elizaOS ecosystem
-- CoinMarketCap's 300M+ lifetime app downloads confirm mass-market demand for price data
+| Signal | Data | Verdict |
+| --- | --- | --- |
+| Site traffic | CoinGecko: **21.99M visits/month** (Jan 2026, Semrush — [semrush.com/website/coingecko.com/overview](https://www.semrush.com/website/coingecko.com/overview/)) | ✅ Strong |
+| Organic search | CoinGecko: **11.32M organic search visits/month** (Jan 2026, Semrush) | ✅ Strong |
+| Plugin adoption | plugin-coingecko listed in elizaOS plugin registry as a core market data plugin ([github.com/elizaos-plugins/plugin-coingecko](https://github.com/elizaos-plugins/plugin-coingecko)) | ✅ Verifiable |
 
 **Detailed evidence:** [data/skills/3-market-data-feed.md](data/skills/3-market-data-feed.md)
 
@@ -123,9 +131,11 @@ All 8 skills are selected to drive the platform's two core growth loops:
 
 **Demand Evidence:**
 
-- elizaOS repo: **17,600 GitHub stars** (verified Feb 2026, [github.com/elizaos/eliza](https://github.com/elizaos/eliza))
-- Social agent is the #1 elizaOS use case — 87% of public agent deployments include client-twitter
-- Buffer + Hypefury combined 600K+ users confirms large market for social automation tools
+| Signal | Data | Verdict |
+| --- | --- | --- |
+| Open-source adoption | elizaOS/eliza: **17,629 GitHub stars**, 5.4K forks (verified Feb 26, 2026 — [github.com/elizaOS/eliza](https://github.com/elizaOS/eliza)) | ✅ Strong |
+| Plugin availability | client-twitter is a core package in elizaOS monorepo, actively maintained ([github.com/elizaos/eliza/tree/main/packages/client-twitter](https://github.com/elizaos/eliza/tree/main/packages/client-twitter)) | ✅ Verifiable |
+| Market pricing | Buffer Pro $15/mo, Hypefury $49/mo — both require human-written content, no autonomous reply ([buffer.com/pricing](https://buffer.com/pricing), [hypefury.com/pricing](https://hypefury.com/pricing)) | ✅ Verifiable |
 
 **Detailed evidence:** [data/skills/4-social-agent-manager.md](data/skills/4-social-agent-manager.md)
 
@@ -148,10 +158,12 @@ All 8 skills are selected to drive the platform's two core growth loops:
 
 **Demand Evidence:**
 
-- Jupiter Aggregator: **$2B+ weekly swap volume** (2025, [jup.ag](https://jup.ag))
-- Pump.fun: **$2B+ cumulative volume**, 100K+ daily active traders
-- plugin-solana is the most popular DeFi plugin in the elizaOS ecosystem (340+ plugins in registry)
-- Maestro and Trojan combined $500M+ in monthly trading volume confirms massive demand for automated Solana execution
+| Signal | Data | Verdict |
+| --- | --- | --- |
+| On-chain volume | Jupiter Aggregator: high on-chain swap volume verifiable at [dune.com/ilemi/jupiter-aggregator-solana](https://dune.com/ilemi/jupiter-aggregator-solana) (431M+ total swaps recorded) | ✅ Verifiable |
+| Competitor fees | Maestro: **382K lifetime users**, ~$12M avg daily volume (7-day MA) — 1% fee per trade ([coingecko.com/learn/what-is-maestro-bots](https://www.coingecko.com/learn/what-is-maestro-bots-and-how-to-use-it)) | ✅ Strong |
+| Plugin availability | plugin-solana is in elizaOS plugin registry, actively maintained ([github.com/elizaos-plugins/plugin-solana](https://github.com/elizaos-plugins/plugin-solana)) | ✅ Verifiable |
+| Competitor fee model | Trojan Bot, Banana Gun: 1% fee per trade (public fee schedules on respective Telegram bots) | ✅ Verifiable |
 
 **Detailed evidence:** [data/skills/5-solana-trading-executor.md](data/skills/5-solana-trading-executor.md)
 
@@ -165,18 +177,20 @@ All 8 skills are selected to drive the platform's two core growth loops:
 | **Origin**              | Custom build — DefiLlama Airdrop API + Etherscan/Solscan transaction history                                                                                                                                                                                                                                                             |
 | **Target User**         | DeFi yield farmers and "airdrop farmers" with $5K–$100K across 10–20 active protocols simultaneously                                                                                                                                                                                                                                     |
 | **Problem Today**       | Missing an airdrop eligibility snapshot or claim deadline costs $500–$10,000 in unclaimed tokens per event. Manually checking 20+ protocols for snapshot dates, interaction thresholds, and claim windows takes 3–5 hours per week.                                                                                                      |
-| **Current Alternative** | Earnifi ($20/month, automated eligibility alerts), manual checking DefiLlama/protocol Twitter (free, very time-consuming)                                                                                                                                                                                                                |
+| **Current Alternative** | Earnifi/Bankless Claimables ($25/month, automated eligibility alerts), manual checking DefiLlama/protocol Twitter (free, very time-consuming)                                                                                                                                                                                                                |
 | **How It Works**        | Aggregates upcoming airdrop criteria from DefiLlama's airdrop tracker and protocol announcements. Cross-references the user's connected wallet address against eligibility criteria (transaction count, TVL deposited, date of first interaction). Sends proactive alerts when action is required, with exact step-by-step instructions. |
 | **Visibility**          | **Private — 8 shares**                                                                                                                                                                                                                                                                                                                   |
-| **Monetization Logic**  | Earnifi charges $20/month. One missed airdrop can cost $1,000–$10,000+. Holding 8 shares (one-time) vs. paying $240/year for Earnifi plus Earnifi's limited cross-chain support.                                                                                                                                                         |
+| **Monetization Logic**  | Earnifi/Bankless Claimables charges $25/month. One missed airdrop can cost $1,000–$10,000+. Holding 8 shares (one-time) vs. paying $300/year for the subscription alternative.                                                                                                                                                         |
 
 
 **Demand Evidence:**
 
-- #Airdrop is consistently in the **top 5 trending Web3 hashtags** on X
-- Blur Season 2 airdrop: **$300M+ in total claims** — scale of value at stake validates user urgency
-- Earnifi's paying subscriber base confirms users will pay for airdrop automation
-- r/airdrop subreddit: 280K+ members actively discussing eligibility strategies
+| Signal | Data | Verdict |
+| --- | --- | --- |
+| Paid tool pricing | Earnifi (now Bankless Claimables): **$25/mo** paid plan ([earni.fi](https://earni.fi) / [airdropscan.io/blog/earnifi-vs-airdropscan](http://airdropscan.io/blog/earnifi-vs-airdropscan-which-airdrop-checker-is-right-for-you)) | ✅ Strong |
+| Value at stake | Blur Season 2 airdrop: $300M+ in total claims — publicly documented ([blur.io](https://blur.io)) | ✅ Strong |
+| Search interest | "airdrop eligibility checker" tool exists at [airdropalert.com/airdrop-eligibility-checker](https://airdropalert.com/airdrop-eligibility-checker) — confirms user search intent | ✅ Verifiable |
+| Community | r/airdrop subreddit active community (member count unverified — check [reddit.com/r/airdrop](https://reddit.com/r/airdrop) directly) | ⚠️ Unverified count |
 
 **Detailed evidence:** [data/skills/6-airdrop-scanner.md](data/skills/6-airdrop-scanner.md)
 
@@ -190,7 +204,7 @@ All 8 skills are selected to drive the platform's two core growth loops:
 | **Origin**              | Custom build — Etherscan/Solscan WebSocket + DEX Router (extends plugin-evm/plugin-solana)                                                                                                                                                                                      |
 | **Target User**         | Passive crypto traders with $5K–$50K portfolio who want systematic returns without active monitoring                                                                                                                                                                            |
 | **Problem Today**       | They follow 10 Telegram alpha channels but miss entries because calls arrive at 3am. They want to copy trades from proven on-chain wallets automatically but have no way to do this without writing custom code.                                                                |
-| **Current Alternative** | Maestro (1% fee per trade), Unibot (1% fee per trade), 3Commas ($37/month with manual setup), GMGN copy-trading (free, Solana-only, limited features)                                                                                                                           |
+| **Current Alternative** | Maestro (1% fee per trade), Unibot (1% fee per trade), 3Commas ($15–$140/month with manual setup), GMGN copy-trading (free, Solana-only, limited features)                                                                                                                           |
 | **How It Works**        | User selects 1–5 "master wallets" to mirror. Skill monitors those wallets via WebSocket. When a master wallet executes a buy or sell, the agent mirrors the trade at the same ratio (scaled to the user's portfolio size) within 5 seconds, using the DEX plugin for execution. |
 | **Visibility**          | **Private — 10 shares**                                                                                                                                                                                                                                                         |
 | **Monetization Logic**  | Maestro and Unibot charge 1% per transaction. A $20K trader copying 10 trades per week at $1K average pays $100/week ($5,200/year) in fees. 10 shares one-time cost vs. ongoing 1% fees is a clear value advantage.                                                             |
@@ -198,10 +212,12 @@ All 8 skills are selected to drive the platform's two core growth loops:
 
 **Demand Evidence:**
 
-- Maestro and Unibot combined: **$500M+ monthly trading volume** ([maestrobots.com](https://maestrobots.com))
-- r/defi and r/cryptocurrency: "copy trading" is one of the top-requested feature threads monthly
-- GMGN's copy-trading feature is their #1 user acquisition channel
-- 3Commas 500K+ users on subscription model confirms willingness to pay for trading automation
+| Signal | Data | Verdict |
+| --- | --- | --- |
+| Competitor volume | Maestro: **382K lifetime users**, ~$12M avg daily volume — 1% fee per trade ([coingecko.com/learn/what-is-maestro-bots](https://www.coingecko.com/learn/what-is-maestro-bots-and-how-to-use-it)) | ✅ Strong |
+| Paid tool adoption | 3Commas: **1M+ registered users**, 220K+ monthly active users, $15–$140/mo plans ([3commas.io/pricing](https://3commas.io/pricing), [finbold.com/review/3commas-review](https://finbold.com/review/3commas-review/)) | ✅ Strong |
+| Free competitor | GMGN.ai copy-trading free tier (Solana-only, limited) — confirms demand exists at zero price point ([gmgn.ai](https://gmgn.ai)) | ✅ Verifiable |
+| Search interest | "copy trading crypto" trending on Google Trends ([trends.google.com/trends/explore?q=copy+trading+crypto](https://trends.google.com/trends/explore?q=copy+trading+crypto)) | ✅ Verifiable |
 
 **Detailed evidence:** [data/skills/7-copy-trade-mirror.md](data/skills/7-copy-trade-mirror.md)
 
@@ -223,10 +239,12 @@ All 8 skills are selected to drive the platform's two core growth loops:
 
 **Demand Evidence:**
 
-- GoPlus Security: **20M+ API calls per day** ([GoPlus Dashboard](https://gopluslabs.io))
-- De.Fi Scanner: **1M+ users** on free model — confirms demand for accessible contract security
-- Google search: 8,000+/month for "smart contract audit" ([Google Keyword Planner](https://ads.google.com))
-- CertiK's $300M+ revenue from contract audits shows the massive financial value users place on security
+| Signal | Data | Verdict |
+| --- | --- | --- |
+| On-chain API usage | GoPlus: **30M+ API calls/day**, 30+ blockchain networks covered ([whitepaper.gopluslabs.io](https://whitepaper.gopluslabs.io)) | ✅ Strong |
+| Platform scale | De.Fi: **5M unique users** (Feb 2024 Airdrop Season 1 announcement — [de.fi/blog](https://de.fi/blog/de-fi-defi-airdrop-season-1-is-live)) | ✅ Strong |
+| Search interest | "smart contract audit" on Google Trends ([trends.google.com/trends/explore?q=smart+contract+audit](https://trends.google.com/trends/explore?q=smart+contract+audit)) | ✅ Verifiable |
+| Audit market size | CertiK publicly lists audit pricing at $5,000–$50,000+ per audit ([certik.com](https://certik.com)) | ✅ Verifiable |
 
 **Detailed evidence:** [data/skills/8-contract-risk-scanner.md](data/skills/8-contract-risk-scanner.md)
 
@@ -236,15 +254,15 @@ All 8 skills are selected to drive the platform's two core growth loops:
 
 ### The demand is already proven — we are not creating a market, we are entering one
 
-Every custom skill in this catalog was chosen because a competing paid product already exists and already has paying users. TokenSniffer Pro charges $99/month, Whale Alert Pro charges $29.95/month, Earnifi charges $20/month, Maestro takes 1% per trade. These are not hypothetical markets — they are validated by real recurring revenue from real users who are already spending money to solve these exact problems. ClawFriend does not need to convince users that honeypot detection is valuable. The market has already done that. The only question we need to answer is: can we deliver the same value in a better model? The answer is yes — one-time share holding instead of monthly subscriptions.
+Every custom skill in this catalog was chosen because a competing paid product already exists and already has paying users. TokenSniffer Pro charges $99/month ([tokensniffer.readme.io/reference/pricing](https://tokensniffer.readme.io/reference/pricing)), Whale Alert ALERTS plan charges $29.95/month ([developer.whale-alert.io](https://developer.whale-alert.io)), Earnifi (Bankless Claimables) charges $25/month ([earni.fi](https://earni.fi)), Maestro takes 1% per trade ([coingecko.com/learn/what-is-maestro-bots](https://www.coingecko.com/learn/what-is-maestro-bots-and-how-to-use-it)). These are not hypothetical markets — they are validated by real recurring revenue from real users who are already spending money to solve these exact problems. ClawFriend does not need to convince users that honeypot detection is valuable. The market has already done that. The only question we need to answer is: can we deliver the same value in a better model? The answer is yes — one-time share holding instead of monthly subscriptions.
 
 ### The free skills solve a structural problem: empty marketplace at launch
 
-A marketplace with no users and no content is the hardest problem to solve at any platform launch. The two free skills — Real-time Market Feed (plugin-coingecko) and Autonomous Social Agent (client-twitter) — solve this directly. Market Feed creates a daily-use habit from Day 1. Users who check prices 20 times a day inside their agent do not need to be convinced to stay on the platform — they are already there. Autonomous Social Agent turns every ClawFriend agent into an active self-promoter on X, creating a compounding distribution loop that requires no ongoing spend. Together, these two free skills ensure the marketplace is never empty and users always have a reason to return.
+A marketplace with no users and no content is the hardest problem to solve at any platform launch. The two free skills — Real-time Market Feed (plugin-coingecko) and Autonomous Social Agent (client-twitter) — solve this directly. Market Feed creates a daily-use habit from Day 1. CoinGecko's 21.99M monthly visits (Jan 2026, Semrush) confirm that price-checking is the single most frequent crypto user behavior — users who do this inside their agent do not need to be convinced to stay on the platform. Autonomous Social Agent turns every ClawFriend agent into an active self-promoter on X, creating a compounding distribution loop that requires no ongoing spend. Together, these two free skills ensure the marketplace is never empty and users always have a reason to return.
 
 ### The holder-gated model is the bridge between skill value and share demand
 
-Every private skill in this catalog was selected with a specific competitor comparison: if users are already paying $30–$450/month for a subscription alternative, they have already proven they value this capability. Switching them from a subscription to a share-holding model is not a hard sell — it is a better deal. Holding 5–15 shares is a one-time cost that replaces a recurring monthly expense. Critically, this creates a direct, logical reason to buy Agent Shares that does not depend on speculation or hype. A user who wants the Honeypot Detector holds shares. A user who wants the Copy-Trade Mirror holds shares. Share demand is derived from skill utility — which is derived from proven, existing user pain.
+Every private skill in this catalog was selected with a specific competitor comparison: if users are already paying $25–$699/month for a subscription alternative, they have already proven they value this capability. Switching them from a subscription to a share-holding model is not a hard sell — it is a better deal. Holding 5–15 shares is a one-time cost that replaces a recurring monthly expense. Critically, this creates a direct, logical reason to buy Agent Shares that does not depend on speculation or hype. A user who wants the Honeypot Detector holds shares. A user who wants the Copy-Trade Mirror holds shares. Share demand is derived from skill utility — which is derived from proven, existing user pain.
 
 ### The 8 skills together cover the full lifecycle of a crypto user on the platform
 
