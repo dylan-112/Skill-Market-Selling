@@ -40,35 +40,7 @@ Background: subtle radial gradient glow in blue/purple, low opacity
 
 ---
 
-SLIDE 2 — How We Used AI (meta-slide)
-Badge: "AI Workflow" (gray pill)
-Title: "We didn't know Web3. We used AI to learn it in days."
-
-Three cards in a row with arrow connectors between them:
-
-Card 1 — RESEARCH
-Icon: 🔍
-Tool badge: "Perplexity AI"
-"Map all competitors. Find real metrics. Verify on-chain data."
-
-Card 2 — VALIDATE
-Icon: 🧠
-Tool badge: "Claude + Google Trends"
-"Find 8 skills with proven demand — each backed by a paid competitor already earning revenue."
-
-Card 3 — PLAN
-Icon: 🚀
-Tool badge: "Claude + n8n design"
-"4-channel GTM. Unit economics. Week-by-week action plan."
-
-Bottom callout (blue border, full width):
-"Every number in this deck has a real source. AI drafted. Human verified."
-
-Slightly different background from other slides: add a subtle dot-grid pattern overlay at 5% opacity to signal this is the process slide.
-
----
-
-SLIDE 3 — D1: The Gap
+SLIDE 2 — D1: The Gap
 Badge: "D1 — Competitive Landscape" (blue)
 Title: "5 competitors analyzed. None own all three layers."
 
@@ -104,7 +76,7 @@ Bottom strip (full width):
 
 ---
 
-SLIDE 4 — D2: 8 Skills, 2 Purposes
+SLIDE 3 — D2: 8 Skills, 2 Purposes
 Badge: "D2 — Skill Research" (cyan)
 Title: "8 skills. 2 free to acquire users. 6 gated to drive share demand."
 
@@ -134,7 +106,7 @@ Bottom callout (cyan border):
 
 ---
 
-SLIDE 5 — D2: Demand Proof
+SLIDE 4 — D2: Demand Proof
 Badge: "D2 — Skill Research" (cyan)
 Title: "We're not creating a market. We're entering one that already pays."
 
@@ -162,7 +134,7 @@ Bottom (centered, larger text):
 
 ---
 
-SLIDE 6 — D3: Budget Overview
+SLIDE 5 — D3: Budget Overview
 Badge: "D3 — Distribution Plan" (purple)
 Title: "$10,000 · 4 channels · 232 qualified signups in Month 1"
 
@@ -195,7 +167,7 @@ Small note: "Web3 industry benchmark CAC: $40–$120 — we're below it."
 
 ---
 
-SLIDE 7 — AI Automation: Step-by-Step
+SLIDE 6 — AI Automation: Step-by-Step
 Badge: "D3 — AI Automation" (purple)
 Title: "We didn't just use AI to research. We used it to run the channels."
 
@@ -243,7 +215,7 @@ Bottom callout (full width, purple border):
 
 ---
 
-SLIDE 8 — D3: Unit Economics
+SLIDE 7 — D3: Unit Economics
 Badge: "D3 — Distribution Plan" (purple)
 Title: "CAC payback: 2.9 months. Self-sustaining: Month 6–7."
 
@@ -263,32 +235,6 @@ Break-even         ~Month 6–7
 
 Bottom callout (full width, purple border):
 "Judge Q: 'Is $10K enough?' → $34.48 CAC × 232 signups = $8K deployed. Organic brings the rest. Month 2 compounds for free."
-
----
-
-SLIDE 9 — Conclusion
-Badge: "Conclusion" (gradient pill)
-Title: "What AI made possible in days — not months."
-
-Three columns:
-
-D1 (blue header):
-"Mapped 5 competitors with verified data. Found the gap: no one owns bonding curve + native skill market + DeFi on BNB Chain."
-Stat: 11,000+ free skills on ClawHub → $0 for creators → our opportunity
-
-D2 (cyan header):
-"8 skills, each backed by a competitor already earning revenue. Not guessing — entering a proven market with a better model."
-Stat: $25–$699/mo in subscriptions → replaced by one-time share purchase
-
-D3 (purple header):
-"4 channels. $10K. 232 signups. CAC $34.48 — below $40–$120 benchmark. Executable by an intern Monday morning."
-Stat: CAC payback 2.9 months
-
-Bottom (full width, centered, larger text, gradient text blue→cyan→purple):
-"AI didn't replace the thinking. It compressed 3 weeks of research into 3 days — and made every number verifiable."
-
-Footer (small, gray-500):
-"Research tools: Perplexity · Claude · Google Trends · Semrush · CoinGecko · GitHub"
 
 ---
 
